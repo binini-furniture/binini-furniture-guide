@@ -1,0 +1,1 @@
+# binini-furniture-guide
